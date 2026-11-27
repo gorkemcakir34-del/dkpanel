@@ -3,6 +3,7 @@
     <base-config cleartextTrafficPermitted="false" />
     <!-- SSL kurulunca bu bölümü silin -->
     <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">opsrapor.com</domain>
         <domain includeSubdomains="true">gorkemcakir.net.tr</domain>
     </domain-config>
 </network-security-config>
