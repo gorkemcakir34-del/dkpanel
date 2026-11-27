@@ -9,10 +9,10 @@ android {
         applicationId 'tr.net.gorkemcakir.sahadash'
         minSdk 29
         targetSdk 34
-        versionCode 3
-        versionName '1.2'
-        // Site adresi: SSL kurulunca https://gorkemcakir.net.tr/ yapın
-        buildConfigField 'String', 'BASE_URL', '"http://gorkemcakir.net.tr/"'
+        versionCode 4
+        versionName '1.3'
+        // Site adresi: SSL kurulunca https://opsrapor.com/ yapın
+        buildConfigField 'String', 'BASE_URL', '"http://opsrapor.com/"'
     }
     buildFeatures { buildConfig true }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
